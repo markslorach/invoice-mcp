@@ -2,7 +2,7 @@
 
 # Invoice MCP
 
-A Model Context Protocol server for creating professional PDF invoices using natural language.
+A Model Context Protocol server for creating PDF invoices using natural language.
 
 ## Getting Started
 
