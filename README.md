@@ -4,6 +4,10 @@
 
 A Model Context Protocol server for creating PDF invoices using natural language.
 
+## Demo
+
+![invoice-mcp-demo](.github/readme-assets/invoice-mcp-demo.gif)
+
 ## Getting Started
 
 ### Prerequisites
@@ -76,10 +80,6 @@ mike@business.com
 ```
 
 By using the instructions below, you'll be prompted to confirm or add any missing details. You can then confirm and create the invoice without all customer details if needed.
-
-## Demo
-
-![invoice-mcp-demo](.github/readme-assets/invoice-mcp-demo.gif)
 
 ### Logo Requirements
 
@@ -255,18 +255,6 @@ When using online AI services such as Claude Desktop, only include information y
 
 - [ ] Support for generating quotes
 - [ ] Invoice template refinements
-
-## Contributing
-
-Contributions are welcome! If you'd like to improve the Invoice MCP server -
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add some amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
-
-For major changes, please open an issue first to discuss what you'd like to change.
 
 ## Licence
 
