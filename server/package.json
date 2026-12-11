@@ -17,9 +17,9 @@
     "inspector": "npx @modelcontextprotocol/inspector build/index.js"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.30.0",
+    "@modelcontextprotocol/sdk": "^1.32.0",
     "@react-pdf/renderer": "^4.3.0",
-    "zod": "^3.25.64"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@types/node": "^20.11.24",
